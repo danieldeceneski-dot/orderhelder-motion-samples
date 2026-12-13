@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schrijf- en kleurboeken voor 4–8 jaar | OrderHelder</title>
+  <meta name="description" content="Bekijk Nederlandse oefenbladen voor letters, getallen en hele woorden. Kies de auto, de prinses of Mijn eerste klinkers.">
+  <meta property="og:image" content="https://danieldeceneski-dot.github.io/orderhelder-motion-samples/boekjes/auto.jpg">
+  <link rel="stylesheet" href="boeken.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">OrderHelder</a>
+    <a href="#horeca">Voor restaurants ↓</a>
+  </header>
+  <main>
+    <h1>Eerst schrijven, <em>dan kleuren!</em></h1>
+    <p class="lead">Kijk samen binnen in onze Nederlandse A4-werkboeken voor kinderen van 4 tot 8 jaar. De achterkant van elk oefenblad is leeg.</p>
+    <div class="books">
+      <article>
+        <img class="cover" src="auto.jpg" alt="Maak letters en getallen af met een rode raceauto op de omslag" width="616" height="870">
+        <h2>Auto-editie</h2>
+        <p class="details">4–6 jaar · 88 pagina’s</p>
+        <p>Van de A van aap tot de Z van zon. Oefen ook de getallen tot en met 10 en kleur als laatste de raceauto.</p>
+        <a class="look" href="letter.jpg">Bekijk de letter A ↗</a>
+        <a class="action" href="mailto:orderhelder@outlook.com?subject=Boekbericht%20Auto-editie&amp;body=Stuur%20mij%20eenmalig%20de%20bestellink%20voor%20de%20Auto-editie%20zodra%20het%20boek%20te%20koop%20is.">Mail me bij verschijning</a>
+      </article>
+      <article>
+        <img class="cover" src="prinsessen.jpg" alt="Maak letters en getallen af met een prinses voor een roze kasteel" width="616" height="870">
+        <h2>Prinsesseneditie</h2>
+        <p class="details">4–6 jaar · 88 pagina’s</p>
+        <p>Dezelfde letter- en getaloefeningen als in de Auto-editie, met een eigen omslag en een slotkleurplaat vol prinsesjes en bloemen.</p>
+        <a class="look" href="cijfer.jpg">Bekijk het getal 5 ↗</a>
+        <a class="action" href="mailto:orderhelder@outlook.com?subject=Boekbericht%20Prinsesseneditie&amp;body=Stuur%20mij%20eenmalig%20de%20bestellink%20voor%20de%20Prinsesseneditie%20zodra%20het%20boek%20te%20koop%20is.">Mail me bij verschijning</a>
+      </article>
+      <article>
+        <img class="cover" src="klinkers.jpg" alt="Mijn eerste klinkers met aap, zeep, noot en muur" width="616" height="870">
+        <h2>Mijn eerste klinkers</h2>
+        <p class="details">6–8 jaar · 48 pagina’s</p>
+        <p>Welke letters passen in n__t? Oefen 40 woorden met aa, ee, oo en uu op 24 werkbladen. Schrijf ze daarna zelf.</p>
+        <a class="look" href="noot.jpg">Bekijk het woord noot ↗</a>
+        <a class="action" href="mailto:orderhelder@outlook.com?subject=Boekbericht%20Mijn%20eerste%20klinkers&amp;body=Stuur%20mij%20eenmalig%20de%20bestellink%20voor%20Mijn%20eerste%20klinkers%20zodra%20het%20boek%20te%20koop%20is.">Mail me bij verschijning</a>
+      </article>
+    </div>
+    <p class="notice">De gedrukte boeken zijn in voorbereiding. Stuur de ingevulde e-mail voor één bericht met de bestellink zodra jouw editie verschijnt. Je bestelt nu niets en betaalt €0.</p>
+    <section id="horeca" aria-labelledby="bram">
+      <img src="winter.jpg" alt="Voorbeeld voor een fictief pannenkoekenhuis met een beer, doolhof en de woorden beer en peer" width="670" height="474" loading="lazy">
+      <div>
+        <p class="details">Voor restaurants · Voorbeeld met fictieve naam</p>
+        <h2 id="bram">Bram bakt bij jullie aan tafel</h2>
+        <p>Laat kinderen een pannenkoek versieren, een beer door het doolhof helpen en twee rijmwoorden schrijven terwijl ze op hun eten wachten.</p>
+        <p>Voor <strong>€39</strong> zetten we jullie zaaknaam op dit ontwerp. Inclusief één correctieronde en een drukklaar A4-bestand dat jullie op één locatie onbeperkt mogen afdrukken. Jullie verzorgen de afdrukken zelf.</p>
+        <a class="action" href="mailto:orderhelder@outlook.com?subject=Aanvraag%20Bram%20bakt%20voor%20ons%20restaurant&amp;body=Ik%20heb%20interesse%20in%20de%20placemat%20van%20%E2%82%AC39.%20Graag%20ontvang%20ik%20een%20bevestiging%20van%20de%20levertijd%20en%20de%20betaalwijze.%0A%0ANaam%20op%20het%20ontwerp%3A%20">Vraag de placemat aan</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>OrderHelder · Illustraties met AI-ondersteuning</span>
+    <a href="mailto:orderhelder@outlook.com">orderhelder@outlook.com</a>
+  </footer>
+  <dialog aria-label="Inkijkblad">
+    <form method="dialog"><button autofocus>Sluiten ×</button></form>
+    <img alt="">
+  </dialog>
+  <script>
+    const preview = document.querySelector("dialog")
+    if (typeof preview.showModal === "function") {
+      document.querySelectorAll(".look").forEach(link => {
+        link.addEventListener("click", event => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey) return
+          event.preventDefault()
+          const sheet = preview.querySelector("img")
+          sheet.src = link.href
+          sheet.alt = link.textContent.replace(" ↗", "")
+          preview.showModal()
+        })
+      })
+    }
+  </script>
+</body>
+</html>

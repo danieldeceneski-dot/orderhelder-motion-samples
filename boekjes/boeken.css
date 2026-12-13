@@ -1,0 +1,76 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fffaed;
+  color: #183b35;
+  font: 1rem/1.53 "Trebuchet MS", system-ui, sans-serif;
+}
+header, main, footer { width: min(1120px, 90%); margin: auto; }
+header, footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .6rem;
+  padding: 1.4rem 0;
+}
+header { border-bottom: 1px solid #d5dacb; }
+a { color: #135c4c; text-underline-offset: .23em; font-weight: bold; }
+a:hover { color: #983d22; }
+:focus-visible { outline: 3px solid #db6440; outline-offset: 4px; }
+.brand { text-decoration: none; font-size: 1.32rem; letter-spacing: -.05em; }
+h1, h2 { font-family: Georgia, serif; text-wrap: balance; line-height: 1.08; letter-spacing: -.035em; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.7rem); margin: .64em 0 .24em; text-align: center; }
+em { color: #b84220; }
+.lead { max-width: 39em; margin: auto; text-align: center; font-size: 1.14rem; }
+.books { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5%; margin: 3rem 0 2rem; }
+article { display: flex; flex-direction: column; align-items: flex-start; }
+img { display: block; width: 100%; height: auto; }
+.cover {
+  width: 86%;
+  margin: 0 auto 1.8rem;
+  border-radius: 2px 6px 6px 2px;
+  box-shadow: -2px 2px 0 #e7dece, -4px 4px 0 #c3b397, 1px 14px 20px #52372a26;
+}
+h2 { font-size: clamp(1.65rem, 2.55vw, 2.2rem); margin: 0; }
+.details { color: #8e3c21; font-weight: bold; font-size: .94rem; margin: .55rem 0 0; }
+.look { margin: auto 0 1.1rem; }
+.action, button {
+  display: inline-block;
+  background: #145748;
+  color: white;
+  text-decoration: none;
+  padding: .8rem 1.15rem;
+  border: 0;
+  border-radius: 2rem;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+}
+.action:hover, button:hover { color: white; background: #10392e; }
+.notice { font-size: .95rem; max-width: 52rem; margin: 2.5rem auto; text-align: center; }
+section {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 5%;
+  align-items: center;
+  padding: 2.5rem 0;
+  border-block: 1px solid #ccd3c1;
+}
+section img { box-shadow: 0 8px 20px #50372b15; }
+section .details { margin: 0 0 .7rem; }
+footer { font-size: .89rem; }
+dialog { padding: .6rem; border: 0; border-radius: 12px; }
+dialog::backdrop { background: #0c2622bc; }
+dialog img { width: auto; max-width: 84vw; max-height: 76dvh; }
+dialog form { display: flex; justify-content: flex-end; }
+dialog button { padding: .55rem 1rem; }
+@media (max-width: 760px) {
+  .books, section { grid-template-columns: 1fr; gap: 2rem; }
+  article { width: min(100%, 25rem); margin: auto; }
+  .cover { width: min(76%, 16rem); }
+  .lead { font-size: 1rem; }
+  header a { font-size: .88rem; }
+  .notice { margin: 1.6rem auto; }
+}
